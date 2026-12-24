@@ -1,7 +1,7 @@
 {
   "schema_version": 2,
   "notice": {
-    "enabled": false,
+    "enabled": true,
     "text": "Mọi người có thể dùng launcher của riêng mình mà không cần dùng launcher của server.",
     "speed_sec": 32
   },
