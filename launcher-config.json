@@ -1,0 +1,5 @@
+{
+  "server_config_url": "https://raw.githubusercontent.com/tuanvik206/th-true-meow-config/main/server-config.json",
+  "news_url": "https://raw.githubusercontent.com/tuanvik206/th-true-meow-config/main/news.json",
+  "discord_client_id": "1585570369723703449"
+}
