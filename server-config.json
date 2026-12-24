@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "notice": {
+    "enabled": false,
+    "text": "Mọi người có thể dùng launcher của riêng mình mà không cần dùng launcher của server.",
+    "speed_sec": 32
+  },
+  "servers": [
+    {
+      "server_id": "servermc-default",
+      "name": "TH True Meow Minecraft Server",
+      "host": "127.0.0.1",
+      "port": 25565,
+      "mc_version": "26.3",
+      "mod_loader": "Vanilla",
+      "mod_loader_version": "",
+      "modpack_name": "TH True Meow Minecraft Modpack",
+      "modpack_version": "1.0.0",
+      "auth_mode": "LocalProfileOnly",
+      "auth_instructions": "Đăng nhập Discord trong launcher trước khi tải game và vào server.",
+      "manifest_url": "https://raw.githubusercontent.com/tuanvik206/th-true-meow-config/main/manifest.json"
+    }
+  ]
+}
